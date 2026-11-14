@@ -113,8 +113,8 @@ const upcomingEvents = [
     location:
       "AMCH Auditorium, Arunai Medical College and Hospital, Velu Nagar, Thenmathur, Tiruvannamalai, Tamil Nadu - 606603",
     image:
-      "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628597/WhatsApp_Image_2026-11-13_at_5.11.56_PM_vmc11a.jpg",
-    type: "Cosmetic Gynecology",
+      "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794630401/Arunai_Medicon_OGCON_26_Conference_Poster_vdxxod.png",
+    type: "CME",
     isUpcoming: false,
     hasGallery: true,
   },

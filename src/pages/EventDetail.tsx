@@ -171,10 +171,10 @@ const eventDetails: Record<
         date: "11th October, 2026",
         location:
             "AMCH Auditorium, Arunai Medical College and Hospital, Velu Nagar, Thenmathur, Tiruvannamalai, Tamil Nadu - 606603",
-        category: "SEMINAR",
+        category: "CME",
         isUpcoming: false,
         poster:
-            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628597/WhatsApp_Image_2026-11-13_at_5.11.56_PM_vmc11a.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794630401/Arunai_Medicon_OGCON_26_Conference_Poster_vdxxod.png",
         images: [
             "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628671/WhatsApp_Image_2026-11-13_at_5.12.45_PM_1_acqnou.jpg",
             "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628678/WhatsApp_Image_2026-11-13_at_5.12.45_PM_xvrzs7.jpg",
@@ -273,7 +273,7 @@ const EventDetail = () => {
                             <h2 className="text-2xl font-serif font-bold text-black uppercase tracking-wide mb-10 text-center">
                                 Event Gallery
                             </h2>
-                            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-3 gap-4">
+                            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6">
                                 {event.images.map((src, i) => (
                                     <motion.div
                                         key={i}
@@ -281,13 +281,13 @@ const EventDetail = () => {
                                         whileInView={{ opacity: 1, scale: 1 }}
                                         viewport={{ once: true }}
                                         transition={{ delay: i * 0.05 }}
-                                        className="relative rounded-2xl overflow-hidden shadow-md cursor-pointer group aspect-[4/3]"
+                                        className="relative rounded-2xl overflow-hidden shadow-md cursor-pointer group bg-slate-100 border border-slate-200"
                                         onClick={() => openLightbox(i)}
                                     >
                                         <img
                                             src={src}
                                             alt={`Event photo ${i + 1}`}
-                                            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                            className="w-full h-auto object-contain max-h-[min(70vh,720px)] mx-auto block transition-transform duration-500 group-hover:scale-[1.02]"
                                             loading="lazy"
                                         />
                                         <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-all duration-300 flex items-center justify-center">
@@ -310,7 +310,7 @@ const EventDetail = () => {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center"
+                        className="fixed inset-0 z-50 bg-black/90 flex items-center justify-center p-4 sm:p-8"
                         onClick={closeLightbox}
                     >
                         {/* Close */}
@@ -338,7 +338,7 @@ const EventDetail = () => {
                             animate={{ opacity: 1, scale: 1 }}
                             exit={{ opacity: 0, scale: 0.95 }}
                             transition={{ duration: 0.25 }}
-                            className="max-h-[85vh] max-w-[90vw] object-contain rounded-2xl shadow-2xl"
+                            className="max-h-[92vh] max-w-[min(96vw,1400px)] w-auto h-auto object-contain rounded-2xl shadow-2xl"
                             onClick={(e) => e.stopPropagation()}
                         />
 
