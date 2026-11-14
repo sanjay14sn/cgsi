@@ -101,9 +101,16 @@ const eventDetails: Record<
         date: "Saturday 27th June 2026 | 2.00 PM – 4.30 PM",
         location: "IMA Tambaram",
         category: "Workshop",
-        isUpcoming: true,
+        isUpcoming: false,
         poster: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1782107178/WhatsApp_Image_2026-06-17_at_4.38.30_PM_bqzzgv.jpg",
-        images: [],
+        images: [
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628093/WhatsApp_Image_2026-11-13_at_3.36.54_PM_ig8pth.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628134/WhatsApp_Image_2026-11-13_at_3.51.00_PM_b61i9e.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628253/WhatsApp_Image_2026-11-13_at_3.52.06_PM_n2o5wm.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628259/WhatsApp_Image_2026-11-13_at_3.52.07_PM_1_idkwk4.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628265/WhatsApp_Image_2026-11-13_at_3.52.07_PM_bu7p0r.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628271/WhatsApp_Image_2026-11-13_at_3.52.08_PM_fbraxz.jpg",
+        ],
     },
     "7": {
         title: "Cosmetic Gynecology Masterclass",
@@ -111,9 +118,14 @@ const eventDetails: Record<
         date: "Sunday 19th July 2026 | 2:00 PM – 7:00 PM",
         location: "Taj Horizon, Goa",
         category: "Seminar",
-        isUpcoming: true,
+        isUpcoming: false,
         poster: "/masterclass-goa-2026.jpg",
-        images: [],
+        images: [
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627851/WhatsApp_Image_2026-11-12_at_8.36.39_AM_ebxovn.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627908/WhatsApp_Image_2026-11-12_at_8.37.00_AM_futooz.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627931/WhatsApp_Image_2026-11-12_at_8.37.23_AM_q0efwy.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627937/WhatsApp_Image_2026-11-12_at_8.37.39_AM_j95ggf.jpg",
+        ],
     },
 
     "8": {
@@ -151,6 +163,22 @@ const eventDetails: Record<
             "/Event-sept-2.jpeg",
             "/Event-sept-3.jpeg",
             "/Event-sept-4.jpeg",
+        ],
+    },
+    "10": {
+        title: "4th Arunai Medicon OGCON'26",
+        subtitle: "National Conference on Obstetrics & Gynaecology",
+        date: "11th October, 2026",
+        location:
+            "AMCH Auditorium, Arunai Medical College and Hospital, Velu Nagar, Thenmathur, Tiruvannamalai, Tamil Nadu - 606603",
+        category: "SEMINAR",
+        isUpcoming: false,
+        poster:
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628597/WhatsApp_Image_2026-11-13_at_5.11.56_PM_vmc11a.jpg",
+        images: [
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628671/WhatsApp_Image_2026-11-13_at_5.12.45_PM_1_acqnou.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628678/WhatsApp_Image_2026-11-13_at_5.12.45_PM_xvrzs7.jpg",
+            "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628683/WhatsApp_Image_2026-11-13_at_5.13.01_PM_t0jbqh.jpg",
         ],
     },
 

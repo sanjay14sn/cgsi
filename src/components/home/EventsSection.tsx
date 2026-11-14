@@ -62,7 +62,7 @@ const events = [
     location: "IMA Tambaram",
     image: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1782107178/WhatsApp_Image_2026-06-17_at_4.38.30_PM_bqzzgv.jpg",
     category: "Workshop",
-    isUpcoming: true,
+    isUpcoming: false,
   },
   {
     id: 7,
@@ -70,9 +70,9 @@ const events = [
     description: "Scientific Partner for the Global Aesthetics Summit 2026 in collaboration with MEGO – Middle East OBGYN, Dubai.",
     date: "Sunday 19th July 2026 | 2:00 PM – 7:00 PM",
     location: "Taj Horizon, Goa",
-    image: "/masterclass-goa-2026.jpg",
+    image: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627851/WhatsApp_Image_2026-11-12_at_8.36.39_AM_ebxovn.jpg",
     category: "Seminar",
-    isUpcoming: true,
+    isUpcoming: false,
   },
   {
     id: 8,
@@ -94,6 +94,18 @@ const events = [
     location: "Hotel Vijay Park",
     image: "/september.jpeg",
     category: "CME",
+    isUpcoming: false,
+  },
+  {
+    id: 10,
+    title: "4th Arunai Medicon OGCON'26",
+    description: "National Conference on Obstetrics & Gynaecology",
+    date: "11th October, 2026",
+    location:
+      "AMCH Auditorium, Arunai Medical College and Hospital, Velu Nagar, Thenmathur, Tiruvannamalai, Tamil Nadu - 606603",
+    image:
+      "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794628597/WhatsApp_Image_2026-11-13_at_5.11.56_PM_vmc11a.jpg",
+    category: "SEMINAR",
     isUpcoming: false,
   },
 
