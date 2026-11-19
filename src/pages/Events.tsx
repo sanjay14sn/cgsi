@@ -76,7 +76,7 @@ const upcomingEvents = [
     description: "Scientific Partner for the Global Aesthetics Summit 2026 in collaboration with MEGO – Middle East OBGYN, Dubai.",
     date: "Sunday 19th July 2026 | 2:00 PM – 7:00 PM",
     location: "Taj Horizon, Goa",
-    image: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627851/WhatsApp_Image_2026-11-12_at_8.36.39_AM_ebxovn.jpg",
+    image: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1795065095/a08df2d6-e475-4225-9daa-e4afb2bd2552_liki7g.jpg",
     type: "Seminar",
     isUpcoming: false,
     hasGallery: true,

@@ -119,7 +119,7 @@ const eventDetails: Record<
         location: "Taj Horizon, Goa",
         category: "Seminar",
         isUpcoming: false,
-        poster: "/masterclass-goa-2026.jpg",
+        poster: "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1795065095/a08df2d6-e475-4225-9daa-e4afb2bd2552_liki7g.jpg",
         images: [
             "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627851/WhatsApp_Image_2026-11-12_at_8.36.39_AM_ebxovn.jpg",
             "https://res.cloudinary.com/dq6gr5zjc/image/upload/v1794627908/WhatsApp_Image_2026-11-12_at_8.37.00_AM_futooz.jpg",

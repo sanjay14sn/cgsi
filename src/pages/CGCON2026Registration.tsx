@@ -18,17 +18,17 @@ const FLOWERS = {
 };
 
 const PACKAGES = [
-    { id: "cgsi-conf", description: "CGSI members – Conference only –", price: "Rs 15,000", amount: "15000" },
+    { id: "cgsi-conf", description: "CGSI members – Conference only –", price: "Rs 18,000", amount: "18000" },
     {
-        id: "cgsi-both", description: "CGSI members – Conference + Workshop –", price: "Rs 20,900", amount: "20900", breakdown: [
-            { label: "Conference", amount: "15000" },
+        id: "cgsi-both", description: "CGSI members – Conference + Workshop –", price: "Rs 23,900", amount: "23900", breakdown: [
+            { label: "Conference", amount: "18000" },
             { label: "Workshop", amount: "5900" },
         ]
     },
-    { id: "noncgsi-conf", description: "Non-CGSI members – Conference only –", price: "Rs 16,000", amount: "16000" },
+    { id: "noncgsi-conf", description: "Non-CGSI members – Conference only –", price: "Rs 19,000", amount: "19000" },
     {
-        id: "noncgsi-both", description: "Non-CGSI members – Conference + Workshop –", price: "Rs 22,900", amount: "22900", breakdown: [
-            { label: "Conference", amount: "16000" },
+        id: "noncgsi-both", description: "Non-CGSI members – Conference + Workshop –", price: "Rs 25,900", amount: "25900", breakdown: [
+            { label: "Conference", amount: "19000" },
             { label: "Workshop", amount: "6900" },
         ]
     },
@@ -556,7 +556,7 @@ const CGCON2026Registration = () => {
                                     Conference Package
                                 </h3>
                                 <p className="mt-1 text-sm sm:text-base font-semibold text-gray-800">
-                                    Early Bird up to November 16<sup>th</sup>, 2026 <span className="text-red-500">*</span>
+                                Early Bird Ends. Regular Registration Nov 19<sup>th</sup>, 2026 <span className="text-red-500">*</span>
                                 </p>
                             </div>
                             <div className="max-w-3xl mx-auto space-y-2">
@@ -612,7 +612,7 @@ const CGCON2026Registration = () => {
                                 ))}
                             </div>
                             <p className="mt-4 text-sm font-bold text-gray-900 leading-relaxed">
-                                Note: The registration fee includes GST @ 18% and Banquet
+                                Note: The registration fee includes Banquet
                                 <br />
                                 Conference Registration is Mandatory For workshop participation
                             </p>
