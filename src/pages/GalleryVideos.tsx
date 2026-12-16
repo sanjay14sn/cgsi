@@ -22,6 +22,12 @@ const videosData = [
         url: "https://res.cloudinary.com/ddibq0tya/video/upload/v1771408856/2025v_znrc3o.mp4",
         Description: "2nd Cosmetic Gynecology World Congress",
     },
+    {
+        id: 4,
+        title: "CGCON 2026",
+        url: "https://res.cloudinary.com/dq6gr5zjc/video/upload/v1797399882/WhatsApp_Video_2026-12-11_at_1.45.58_PM_uvznaa.mp4",
+        Description: "Pre Congress Workshop",
+    },
 ];
 
 const GalleryVideos = () => {

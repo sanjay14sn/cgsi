@@ -1051,9 +1051,65 @@
   },
   {
     "sno": 151,
-    "name": "DR. THENMOZHI VIJAYAKUMAR",
+    "name": "DR. THENMOZHI VIJIYAKUMAR",
     "memNo": "151",
     "city": "Chennai",
     "state": "Tamilnadu"
+  },
+  {
+    "sno": 152,
+    "name": "DR. RAAGA NAMRATA",
+    "memNo": "152",
+    "city": "Chennai",
+    "state": "Tamilnadu"
+  },
+  {
+    "sno": 153,
+    "name": "DR. JAYANTA BAIN",
+    "memNo": "153",
+    "city": "Kolkata",
+    "state": "West Bengal"
+  },
+  {
+    "sno": 154,
+    "name": "DR. SHAMITTA PRAVEEN BIRMOLE",
+    "memNo": "154",
+    "city": "Kankavali",
+    "state": "Maharashtra"
+  },
+  {
+    "sno": 155,
+    "name": "DR. RAMANI RAO",
+    "memNo": "155",
+    "city": "Chennai",
+    "state": "Tamilnadu"
+  },
+  {
+    "sno": 156,
+    "name": "DR. DEEPA MADHAVAN",
+    "memNo": "156",
+    "city": "Kasaragod",
+    "state": "Kerala"
+  },
+  {
+    "sno": 157,
+    "name": "DR. SANA MALIK",
+    "memNo": "157",
+    "city": "",
+    "state": ""
+  },
+  {
+    "sno": 158,
+    "name": "DR. SURYAPALLEY VIPANCHI",
+    "memNo": "158",
+    "city": "Hyderabad",
+    "state": "Telangana"
+  },
+  {
+    "sno": 159,
+    "name": "DR. JEENU BABU",
+    "memNo": "159",
+    "city": "Trivandrum",
+    "state": "Kerala"
   }
 ]
